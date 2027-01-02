@@ -259,7 +259,7 @@ export function ConverterTool() {
               <div
                 id="unit-result-value"
                 className={`fieldInput ${styles.bigInput}`}
-                style={{ background: "var(--surface-subtle)", color: "var(--purple-deep)" }}
+                style={{ background: "rgba(37, 99, 235, 0.14)", color: "#60a5fa", borderColor: "rgba(96, 165, 250, 0.28)" }}
               >
                 {unitResult}
               </div>
@@ -370,7 +370,7 @@ export function ConverterTool() {
               <div
                 id="cur-result-value"
                 className={`fieldInput ${styles.bigInput}`}
-                style={{ background: "var(--surface-subtle)", color: "var(--purple-deep)" }}
+                style={{ background: "rgba(37, 99, 235, 0.14)", color: "#60a5fa", borderColor: "rgba(96, 165, 250, 0.28)" }}
               >
                 {currencyResult}
               </div>

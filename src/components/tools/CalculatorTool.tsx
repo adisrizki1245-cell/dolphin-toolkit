@@ -340,7 +340,7 @@ export function CalculatorTool() {
                     </div>
                     <div>
                       <div className={styles.outLabel}>Harga Akhir</div>
-                      <div className={styles.outValue} style={{ color: "var(--purple-deep)" }}>
+                      <div className={styles.outValue} style={{ color: "var(--accent-blue-bright)" }}>
                         Rp {formatRupiah(discountOut.finalPrice)}
                       </div>
                     </div>
@@ -367,7 +367,7 @@ export function CalculatorTool() {
                 <div className={styles.percentOutput}>
                   <div>
                     <div className={styles.outLabel}>Hasil</div>
-                    <div className={styles.outValue} style={{ color: "var(--purple-deep)" }}>
+                    <div className={styles.outValue} style={{ color: "var(--accent-blue-bright)" }}>
                       {formatRupiah(percentOfOut)}
                     </div>
                   </div>
@@ -389,7 +389,7 @@ export function CalculatorTool() {
                 <div className={styles.percentOutput}>
                   <div>
                     <div className={styles.outLabel}>Perubahan</div>
-                    <div className={styles.outValue} style={{ color: "var(--purple-deep)" }}>
+                    <div className={styles.outValue} style={{ color: "var(--accent-blue-bright)" }}>
                       {percentChangeOut === null
                         ? "Nilai awal tidak boleh 0"
                         : `${percentChangeOut >= 0 ? "+" : ""}${percentChangeOut.toFixed(2)}%`}

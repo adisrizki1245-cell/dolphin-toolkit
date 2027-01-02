@@ -14,9 +14,9 @@
 }
 
 .dropZone {
-  border: 2.5px dashed var(--border-strong);
-  border-radius: 22px;
-  background: var(--surface-subtle);
+  border: 2px dashed rgba(96, 165, 250, 0.34);
+  border-radius: 20px;
+  background: rgba(13, 21, 38, 0.62);
   padding: 36px 20px;
   text-align: center;
   display: flex;
@@ -30,30 +30,30 @@
 
 .dropZone:hover,
 .dropZoneActive {
-  border-color: var(--purple-deep);
-  background: #f0e6f8;
+  border-color: #38bdf8;
+  background: rgba(37, 99, 235, 0.14);
 }
 
 .dropIcon {
-  width: 56px;
-  height: 56px;
-  border-radius: 18px;
-  background: var(--surface-white);
-  color: var(--purple-deep);
+  width: 54px;
+  height: 54px;
+  border-radius: 16px;
+  background: rgba(59, 130, 246, 0.18);
+  border: 1px solid rgba(96, 165, 250, 0.28);
+  color: #60a5fa;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  box-shadow: var(--shadow-soft);
 }
 
 .dropTitle {
   font-weight: 800;
-  font-size: 1.05rem;
+  font-size: 1.02rem;
   color: var(--ink-primary);
 }
 
 .dropSub {
-  font-size: 0.84rem;
+  font-size: 0.83rem;
   font-weight: 600;
   color: var(--ink-muted);
 }
@@ -69,9 +69,9 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  background: var(--surface-white);
-  border: 1.5px solid var(--border-subtle);
-  border-radius: 16px;
+  background: var(--glass-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
   padding: 10px 12px;
 }
 
@@ -82,7 +82,7 @@
   object-fit: cover;
   border: 1px solid var(--border-subtle);
   flex-shrink: 0;
-  background: var(--surface-subtle);
+  background: var(--surface-input);
 }
 
 .fileInfo {
@@ -92,7 +92,7 @@
 
 .fileName {
   font-weight: 800;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   color: var(--ink-primary);
   white-space: nowrap;
   overflow: hidden;
@@ -100,7 +100,7 @@
 }
 
 .fileMeta {
-  font-size: 0.76rem;
+  font-size: 0.75rem;
   font-weight: 600;
   color: var(--ink-muted);
 }
@@ -114,9 +114,9 @@
 .iconBtn {
   width: 32px;
   height: 32px;
-  border-radius: 10px;
+  border-radius: 9px;
   border: 1px solid var(--border-subtle);
-  background: var(--surface-subtle);
+  background: rgba(255, 255, 255, 0.05);
   color: var(--ink-secondary);
   display: inline-flex;
   align-items: center;
@@ -124,14 +124,15 @@
 }
 
 .iconBtn:hover:not(:disabled) {
-  background: var(--surface-hover);
-  color: var(--purple-deep);
+  background: rgba(59, 130, 246, 0.16);
+  color: #93c5fd;
+  border-color: var(--border-strong);
 }
 
 .settingsCard {
-  background: var(--surface-subtle);
-  border: 1.5px solid var(--border-subtle);
-  border-radius: 22px;
+  background: var(--glass-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 20px;
   padding: 20px;
   display: flex;
   flex-direction: column;
@@ -140,7 +141,7 @@
 
 .settingsTitle {
   font-weight: 800;
-  font-size: 1rem;
+  font-size: 0.98rem;
   color: var(--ink-primary);
 }
 
@@ -152,9 +153,9 @@
 }
 
 .renderCard {
-  background: var(--surface-white);
-  border: 1.5px solid var(--border-subtle);
-  border-radius: 16px;
+  background: var(--glass-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 15px;
   padding: 10px;
   display: flex;
   flex-direction: column;
@@ -165,22 +166,21 @@
   width: 100%;
   aspect-ratio: 3 / 4;
   object-fit: contain;
-  background: #f5f1f8;
+  background: #ffffff;
   border-radius: 10px;
-  border: 1px solid var(--border-subtle);
 }
 
 .progressBar {
   width: 100%;
   height: 8px;
   border-radius: var(--radius-pill);
-  background: rgba(76, 35, 114, 0.14);
+  background: rgba(148, 163, 184, 0.16);
   overflow: hidden;
 }
 
 .progressFill {
   height: 100%;
-  background: var(--purple-deep);
+  background: linear-gradient(90deg, #2563eb 0%, #38bdf8 100%);
   transition: width 160ms linear;
 }
 
@@ -194,12 +194,13 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  background: var(--surface-white);
+  background: var(--surface-input);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-pill);
   padding: 5px 10px;
-  font-size: 0.76rem;
+  font-size: 0.75rem;
   font-weight: 800;
+  color: var(--ink-primary);
 }
 
 @media (max-width: 880px) {

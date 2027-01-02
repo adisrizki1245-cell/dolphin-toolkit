@@ -1,8 +1,8 @@
 .panel {
   margin-top: 18px;
-  background: var(--surface-subtle);
-  border: 1.5px solid var(--border-subtle);
-  border-radius: 20px;
+  background: var(--glass-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 18px;
   padding: 20px;
 }
 
@@ -14,20 +14,25 @@
 }
 
 .catBtn {
-  border: 1.5px solid var(--border-subtle);
-  background: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  background: rgba(255, 255, 255, 0.04);
   color: var(--ink-secondary);
   border-radius: var(--radius-pill);
   padding: 7px 14px;
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   font-weight: 800;
   transition: all var(--dur-fast) var(--ease-out);
 }
 
-.catBtnActive {
-  background: var(--purple-deep);
+.catBtn:hover {
+  border-color: var(--border-strong);
   color: #ffffff;
-  border-color: var(--purple-deep);
+}
+
+.catBtnActive {
+  background: rgba(37, 99, 235, 0.28);
+  color: #93c5fd;
+  border-color: rgba(96, 165, 250, 0.45);
 }
 
 .convGrid {
@@ -38,9 +43,9 @@
 }
 
 .convBox {
-  background: var(--surface-white);
-  border: 1.5px solid var(--border-subtle);
-  border-radius: 16px;
+  background: var(--surface-input);
+  border: 1px solid var(--border-subtle);
+  border-radius: 15px;
   padding: 16px;
   display: flex;
   flex-direction: column;
@@ -48,29 +53,29 @@
 }
 
 .bigInput {
-  font-size: 1.5rem;
+  font-size: 1.45rem;
   font-weight: 800;
   padding: 10px 14px;
 }
 
 .swapBtn {
-  width: 46px;
-  height: 46px;
+  width: 44px;
+  height: 44px;
   border-radius: var(--radius-pill);
-  border: none;
-  background: var(--purple-deep);
+  border: 1px solid rgba(147, 197, 253, 0.35);
+  background: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%);
   color: #ffffff;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   margin-bottom: 40px;
-  box-shadow: 0 6px 14px rgba(76, 35, 114, 0.25);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.36);
   transition: transform var(--dur-fast) var(--ease-out),
-    background var(--dur-fast) var(--ease-out);
+    filter var(--dur-fast) var(--ease-out);
 }
 
 .swapBtn:hover {
-  background: var(--purple-mid);
+  filter: brightness(1.1);
   transform: rotate(180deg);
 }
 
@@ -94,22 +99,22 @@
 }
 
 .tzCard {
-  background: var(--surface-white);
-  border: 1.5px solid var(--border-subtle);
+  background: var(--surface-input);
+  border: 1px solid var(--border-subtle);
   border-radius: 14px;
   padding: 14px;
 }
 
 .tzLabel {
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 800;
   color: var(--ink-muted);
 }
 
 .tzTime {
-  font-size: 1.25rem;
+  font-size: 1.2rem;
   font-weight: 800;
-  color: var(--purple-deep);
+  color: #60a5fa;
   margin-top: 4px;
 }
 
@@ -121,20 +126,20 @@
 }
 
 .textBtn {
-  border: 1.5px solid var(--border-subtle);
-  background: var(--surface-white);
-  color: var(--purple-deep);
+  border: 1px solid var(--border-subtle);
+  background: rgba(59, 130, 246, 0.1);
+  color: #93c5fd;
   border-radius: var(--radius-pill);
   padding: 7px 13px;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 800;
   transition: all var(--dur-fast) var(--ease-out);
 }
 
 .textBtn:hover {
-  background: var(--purple-deep);
+  background: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%);
   color: #ffffff;
-  border-color: var(--purple-deep);
+  border-color: transparent;
 }
 
 .statsBar {
@@ -142,7 +147,7 @@
   flex-wrap: wrap;
   gap: 14px;
   margin-top: 12px;
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   font-weight: 800;
   color: var(--ink-secondary);
 }
@@ -158,11 +163,11 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background: var(--surface-white);
-  border: 1.5px solid var(--border-subtle);
+  background: rgba(15, 23, 42, 0.82);
+  border: 1px solid var(--border-subtle);
   border-radius: var(--radius-pill);
   padding: 6px 12px;
-  font-size: 0.8rem;
+  font-size: 0.79rem;
   font-weight: 800;
   color: var(--ink-primary);
 }

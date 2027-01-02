@@ -530,7 +530,7 @@ export function PdfTool() {
                 step={4}
                 value={imgMargin}
                 onChange={(e) => setImgMargin(Number(e.target.value))}
-                style={{ width: "100%", accentColor: "var(--purple-deep)" }}
+                style={{ width: "100%", accentColor: "var(--accent-blue)" }}
               />
             </div>
 
@@ -813,7 +813,7 @@ export function PdfTool() {
                 max={16}
                 value={docFontSize}
                 onChange={(e) => setDocFontSize(Number(e.target.value))}
-                style={{ width: "100%", accentColor: "var(--purple-deep)" }}
+                style={{ width: "100%", accentColor: "var(--accent-blue)" }}
               />
             </div>
             <div>
@@ -828,7 +828,7 @@ export function PdfTool() {
                 step={4}
                 value={docMargin}
                 onChange={(e) => setDocMargin(Number(e.target.value))}
-                style={{ width: "100%", accentColor: "var(--purple-deep)" }}
+                style={{ width: "100%", accentColor: "var(--accent-blue)" }}
               />
             </div>
             <button

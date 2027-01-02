@@ -48,7 +48,7 @@ export function QrTool() {
   const [waMsg, setWaMsg] = useState("");
 
   // Style fields
-  const [fgColor, setFgColor] = useState("#2d1149");
+  const [fgColor, setFgColor] = useState("#0f172a");
   const [bgColor, setBgColor] = useState("#ffffff");
   const [size, setSize] = useState(512);
   const [ecLevel, setEcLevel] = useState<EcLevel>("M");

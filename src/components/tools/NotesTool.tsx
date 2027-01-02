@@ -388,7 +388,7 @@ export function NotesTool() {
                       {note.title || "Catatan tanpa judul"}
                     </span>
                     {note.pinned && (
-                      <Pin size={14} color="#4c2372" strokeWidth={2.6} aria-label="Pinned" />
+                      <Pin size={14} color="#60a5fa" strokeWidth={2.6} aria-label="Pinned" />
                     )}
                   </div>
                   <div className={styles.noteCardPreview}>

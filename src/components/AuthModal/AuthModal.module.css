@@ -2,8 +2,8 @@
   position: fixed;
   inset: 0;
   z-index: 1000;
-  background: rgba(24, 10, 38, 0.56);
-  backdrop-filter: blur(6px);
+  background: rgba(2, 6, 15, 0.72);
+  backdrop-filter: blur(8px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -19,10 +19,11 @@
 .dialog {
   width: 100%;
   max-width: 440px;
-  background: var(--surface-white);
+  background: rgba(11, 16, 28, 0.96);
+  border: 1px solid rgba(96, 165, 250, 0.22);
   border-radius: var(--radius-sheet);
   padding: 28px;
-  box-shadow: var(--shadow-sheet);
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.72), 0 0 40px rgba(37, 99, 235, 0.14);
   position: relative;
   animation: slideUp 200ms var(--ease-out);
 }
@@ -36,25 +37,25 @@
   position: absolute;
   top: 18px;
   right: 18px;
-  width: 36px;
-  height: 36px;
-  border-radius: var(--radius-pill);
-  border: none;
-  background: var(--surface-subtle);
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle);
+  background: rgba(255, 255, 255, 0.05);
   color: var(--ink-secondary);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  transition: background var(--dur-fast) var(--ease-out);
+  transition: background var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
 }
 
 .closeBtn:hover {
-  background: var(--surface-hover);
-  color: var(--purple-deep);
+  background: rgba(59, 130, 246, 0.16);
+  color: #ffffff;
 }
 
 .heading {
-  font-size: 1.5rem;
+  font-size: 1.45rem;
   font-weight: 800;
   letter-spacing: -0.025em;
   color: var(--ink-primary);
@@ -62,7 +63,7 @@
 }
 
 .subheading {
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   font-weight: 500;
   color: var(--ink-muted);
   margin-bottom: 20px;
@@ -72,9 +73,10 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 6px;
-  background: var(--surface-subtle);
+  background: rgba(5, 8, 16, 0.72);
+  border: 1px solid var(--border-subtle);
   padding: 5px;
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-control);
   margin-bottom: 20px;
 }
 
@@ -82,17 +84,17 @@
   border: none;
   background: transparent;
   padding: 9px 12px;
-  border-radius: var(--radius-pill);
+  border-radius: 9px;
   font-weight: 800;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   color: var(--ink-muted);
   transition: background var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
 }
 
 .modeBtnActive {
-  background: var(--purple-deep);
+  background: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%);
   color: #ffffff;
-  box-shadow: 0 4px 10px rgba(76, 35, 114, 0.24);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.34);
 }
 
 .form {
@@ -104,15 +106,15 @@
 .errorBox {
   background: var(--danger-bg);
   color: var(--danger);
-  border: 1px solid rgba(180, 35, 24, 0.22);
+  border: 1px solid var(--danger-border);
   border-radius: var(--radius-control);
   padding: 10px 14px;
-  font-size: 0.86rem;
+  font-size: 0.84rem;
   font-weight: 700;
 }
 
 .accountCard {
-  background: var(--surface-subtle);
+  background: rgba(16, 24, 42, 0.82);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-card);
   padding: 16px;
@@ -126,7 +128,7 @@
   width: 48px;
   height: 48px;
   border-radius: var(--radius-pill);
-  background: var(--purple-deep);
+  background: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%);
   color: #ffffff;
   display: inline-flex;
   align-items: center;
@@ -143,15 +145,15 @@
 }
 
 .accountEmail {
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   font-weight: 600;
   color: var(--ink-muted);
   word-break: break-word;
 }
 
 .syncBox {
-  background: #f2eaf9;
-  border: 1.5px solid rgba(76, 35, 114, 0.22);
+  background: rgba(37, 99, 235, 0.14);
+  border: 1px solid rgba(96, 165, 250, 0.3);
   border-radius: var(--radius-card);
   padding: 16px;
   margin-bottom: 16px;
@@ -159,13 +161,13 @@
 
 .syncTitle {
   font-weight: 800;
-  font-size: 0.94rem;
-  color: var(--purple-deep);
+  font-size: 0.92rem;
+  color: #93c5fd;
   margin-bottom: 4px;
 }
 
 .syncDesc {
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   color: var(--ink-secondary);
   margin-bottom: 12px;
 }
